@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <title>To-Do List Revou</title>
+    <link rel="stylesheet" 
+    href="css/style.css">
+</head>
+<body>
+    <div class="main-content">
+        <div class="main-todo">
+            <header>
+                <h1>To-Do List</h1>
+            </header>
+            <body>
+                <div class="form">
+                    <form id="form-input">
+                        <input type="text" class="todo" id="todo" placeholder="Add a todo ..." required>
+                        <input type="date" class="date" id="date" name="date" placeholder="mm/dd/yyyy" required>
+                        <input type="submit" class="submit" value="+" name="submit" class="btn-submit">
+                    </form>
+                </div>
+                <div class="action-search-filter">
+                    <div class="input-search">
+                        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                        <input type="text" class="search" id="search" placeholder="Search tasks ...">
+                    </div>
+                    <div class="filter-wrapper">
+                        <select id="searchTask" name="searchTask">
+                            <option value="All">All</option>
+                            <option value="uncompleted">Uncompleted</option>
+                            <option value="completed">Completed</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="action-delete">
+                    <button type="submit" class="submit btn-delete" name="deleteAll" id="deleteAll" aria-label="Hapus">
+                        <i class="fa-solid fa-trash delete-icon"></i> Delete All
+                    </button>
+                </div>
+                <div class="data-task">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Task</th>
+                                <th>Due Date</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="todoTable"></tbody>
+                    </table>
+                </div>
+            </body>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

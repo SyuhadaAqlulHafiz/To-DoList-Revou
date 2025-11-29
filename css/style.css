@@ -1,0 +1,116 @@
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html, body {
+    padding: 0;
+    margin: 0;
+    height: 100%;
+    background: #000000;
+}
+
+.main-content {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-todo {
+    box-shadow: 0 5px 10px rgba(154, 160, 185, .05), 0 15px 40px rgba(166, 173, 201, .2);
+    border-radius: 10px;
+    padding: 30px;
+    background: #ffffff;
+}
+
+h1 {
+    text-align: center;
+}
+
+.form {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    border: 1px solid gray;
+}
+
+input::placeholder {
+    color: gray;
+}
+
+.date::placeholder {
+    color: gray;
+}
+
+.todo, .date {
+    width: 300px;
+    height: 40px;
+    padding-inline-start: 10px;
+    border-radius: 10px;
+}
+
+.submit {
+    font-size: 16px;
+    padding-block: 0px;
+    padding-inline: 15px;
+    border-radius: 5px;
+    border: none;
+    color: #ffffff;
+    background-color: rgb(0, 0, 0);
+}
+
+.action-search-filter {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.input-search {
+    width: 85%;
+}
+
+.filter-wrapper {
+    display: flex;
+    width: 15%;
+}
+
+.search {
+    width: 90%;
+    height: 40px;
+    padding-inline-start: 10px;
+    border-radius: 10px;
+}
+
+.search-icon {
+    padding-inline-end: 10px;
+}
+
+.action-delete {
+    display: flex;
+    justify-content: end;
+}
+
+.action-delete button {
+    padding-inline: 10px;
+    padding-block: 8px;
+}
+
+.data-task {
+    width: 100%;
+    margin-top: 30px;
+}
+
+table {
+    width: 100%;
+}
+
+td {
+    text-align: center;
+    margin-block: 20px;
+}
